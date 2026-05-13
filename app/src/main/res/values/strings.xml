@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Anime Catalog</string>
+
+    <string name="anime1">Death Note</string>
+    <string name="anime2">Attack on Titan (Shingeki no Kyojin)</string>
+    <string name="anime3">Naruto</string>
+    <string name="anime4">One Piece</string>
+    <string name="anime5">Demon Slayer (Kimetsu no Yaiba)</string>
+    <string name="anime6">My Hero Academia (Boku no Hero Academia)</string>
+    <string name="anime7">Sword Art Online</string>
+    <string name="anime8">Fullmetal Alchemist: Brotherhood</string>
+    <string name="anime9">Tokyo Ghoul</string>
+    <string name="anime10">Steins;Gate</string>
+
+    <string name="desc1">Гениальный студент находит таинственную тетрадь смерти и решает создать идеальный мир</string>
+    <string name="desc2">Человечество борется за выживание против гигантских титанов, пожирающих людей</string>
+    <string name="desc3">История молодого ниндзя Наруто, мечтающего стать Хокаге своей деревни</string>
+    <string name="desc4">Приключения Луффи и его пиратской команды в поисках легендарного сокровища</string>
+    <string name="desc5">Танджиро сражается с демонами, чтобы спасти свою сестру и отомстить за семью</string>
+    <string name="desc6">В мире супергероев подросток без способностей мечтает стать величайшим героем</string>
+    <string name="desc7">Игроки оказываются в ловушке виртуальной реальности, где смерть в игре означает смерть в реальности</string>
+    <string name="desc8">Два брата-алхимика ищут философский камень, чтобы вернуть утраченные тела</string>
+    <string name="desc9">Студент Канеки превращается в полу-гуля после трагического инцидента</string>
+    <string name="desc10">Учёный случайно изобретает машину времени и сталкивается с последствиями</string>
+</resources>
